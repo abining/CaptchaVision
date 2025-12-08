@@ -1,12 +1,5 @@
-https://platform.openai.com/api-keys
 
-这是openai的key。
-
-火山的key管理：https://console.volcengine.com/ark/region:ark+cn-beijing/apiKey?apikey=%7B%7D
-
-
-问题是镜像里缺少 libGL.so.1。已更新 Dockerfile，安装 libgl1（并保留原 opencv 依赖），重新构建即可：
-
+CaptchaVision 是一个基于 LLM 的验证码识别服务。提供图像预处理（二值化、去网格线）和 RESTful API，用于自动化验证码识别。
 
 ```
 # 第一步
@@ -21,5 +14,8 @@ docker run -d \
   validata:latest
 ```
 
-若仍有缺依赖，可附加 libglib2.0-0 libsm6 libxext6 libxrender1 libgl1 已包含，不需额外动作。
+
+
+
+
 

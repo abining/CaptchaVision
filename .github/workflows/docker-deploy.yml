@@ -1,4 +1,4 @@
-name: Docker 部署 python项目
+name: Docker 部署 CaptchaVision API
 
 on:
   push:
@@ -32,9 +32,9 @@ jobs:
           context: .
           push: true
           tags: |
-            crpi-4yaxqbq8p9texb2c.cn-hangzhou.personal.cr.aliyuncs.com/chouvelgis/nestjs:latest
-            crpi-4yaxqbq8p9texb2c.cn-hangzhou.personal.cr.aliyuncs.com/chouvelgis/nestjs:${{ github.sha }}
-            crpi-4yaxqbq8p9texb2c.cn-hangzhou.personal.cr.aliyuncs.com/chouvelgis/nestjs:v${{ github.run_number }}
+            ${{ secrets.ALI_DOCKER_HUB_REGISTRY }}/chouvelgis/${{ secrets.REPO_NAME }}:latest
+            ${{ secrets.ALI_DOCKER_HUB_REGISTRY }}/chouvelgis/${{ secrets.REPO_NAME }}:${{ github.sha }}
+            ${{ secrets.ALI_DOCKER_HUB_REGISTRY }}/chouvelgis/${{ secrets.REPO_NAME }}:v${{ github.run_number }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
